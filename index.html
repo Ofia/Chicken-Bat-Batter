@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chicken Bat Batter - 8-Bit Baseball Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <h1>🐔 CHICKEN BAT BATTER ⚾</h1>
+            <div class="game-stats">
+                <div class="score">Score: <span id="score">0</span></div>
+                <div class="lives">Lives: <span id="lives">3</span></div>
+                <div class="high-score">High Score: <span id="highScore">0</span></div>
+            </div>
+        </div>
+        
+        <canvas id="gameCanvas" width="800" height="400"></canvas>
+        
+        <div class="game-controls">
+            <div class="control-info">
+                <p><strong>Controls:</strong></p>
+                <p>↑ Arrow - Jump</p>
+                <p>↓ Arrow - Duck</p>
+                <p>SPACE - Swing Bat</p>
+            </div>
+            <button id="startBtn" class="start-btn">START GAME</button>
+            <button id="pauseBtn" class="pause-btn" style="display: none;">PAUSE</button>
+            <button id="soundBtn" class="sound-btn">🔊 SOUND ON</button>
+        </div>
+        
+        <div class="start-screen" id="startScreen">
+            <h2>🐔 CHICKEN BAT BATTER ⚾</h2>
+            <p>Hit baseballs, avoid bats!</p>
+            <div class="controls-preview">
+                <p>↑ Jump | ↓ Duck | SPACE Swing</p>
+            </div>
+            <div class="press-key">PRESS ANY KEY TO START</div>
+        </div>
+        
+        <div class="level-complete" id="levelComplete" style="display: none;">
+            <h2>🏆 HOME RUN! 🏆</h2>
+            <p>LEVEL COMPLETE</p>
+            <div class="level-stats">
+                <p>Level: <span id="currentLevel">1</span></p>
+                <p>Total Score: <span id="levelScore">0</span></p>
+            </div>
+            <div class="continue-prompt">
+                <p>Press SPACE to continue to next level</p>
+                <button id="continueBtn" class="continue-btn">OR CLICK HERE</button>
+            </div>
+        </div>
+        
+        <div class="game-over" id="gameOver" style="display: none;">
+            <h2>GAME OVER!</h2>
+            <p>Final Score: <span id="finalScore">0</span></p>
+            <div class="restart-prompt">
+                <p>Press ENTER to play again</p>
+                <button id="restartBtn" class="restart-btn">OR CLICK HERE</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="sounds.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
